@@ -1,0 +1,1 @@
+This is brought to you by the continuing existence of good people and good documentation.
