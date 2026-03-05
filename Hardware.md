@@ -12,3 +12,13 @@ But Wait! You said it was checking its organs? What are the organs it needs to h
 These 4 Components is what is referred to as Minimum Configuration or MinConfig. We will Come back around to this term later when we cover Isolation Testing. Isolation Testing is the process of isolating a Hardware Issue by removing or adding parts to a Machine.
 
 Note: It's important to realize that all 4 of those items must be compatible with one another. An AMD CPU will not work on a Motherboard with an INTEL Chipset. DDR5 RAM will not work on a Motherboard that only supports DDR3. A Power Supply with a low enough Wattage may not power all the devices in the Computer. 
+
+###BIOS
+What is a BIOS? Its the Basic Input/Output Service. This is the first thing that actually loads on your PC, Right after the PC POSTs. You see that main start up screen with your laptop manufacturer or motherboard creator's logo. This is where you'll Smash F10 or F11 depending on your system to get to the BIOS Menu. Here you can observe things like Fan speeds, Temps, CPU Clocking, set the Date & time, Access your Boot Menu. 
+
+Quick tip: Some Manufacturers, like HP, let you smash F9 to quickly Access the Boot Menu! (This comes in handy when Re-imaging devices.)
+
+Note: Its important to note that BIOS is stored on the Motherboard, and it is flashed to the firmware of the device to allow you some control at a bare bones level. BIOS is NOT an Operating System it is simply part of the device's firmware.
+
+###
+ 
